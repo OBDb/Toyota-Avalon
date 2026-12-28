@@ -1,6 +1,9 @@
 command_id: 7E0.0147
 test_cases:
 - expected_values:
+    TP_B: 47.84314
+  response: 7E80341477A
+- expected_values:
     TP_B: 49.01961
   response: 7E80341477D
 - expected_values:

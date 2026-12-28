@@ -1,5 +1,8 @@
 command_id: 7E0.013F
 test_cases:
 - expected_values:
+    CATEMP22: 256.9
+  response: 7E804413F0B99
+- expected_values:
     CATEMP22: 264.2
   response: 7E804413F0BE2
