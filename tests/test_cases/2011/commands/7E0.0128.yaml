@@ -1,0 +1,6 @@
+command_id: 7E0.0128
+test_cases:
+- expected_values:
+    LAMBDA21_VOLT: 0.99731
+    O2S21_VOLT: 3.23767
+  response: 7E80641287FA8679B
