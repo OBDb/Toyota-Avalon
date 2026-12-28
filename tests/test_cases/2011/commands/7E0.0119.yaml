@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     O2S22: 0.155
   response: 7E80441191FFF
+- expected_values:
+    O2S22: 0.465
+  response: 7E80441195DFF

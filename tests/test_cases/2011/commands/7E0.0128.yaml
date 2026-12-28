@@ -4,3 +4,7 @@ test_cases:
     LAMBDA21_VOLT: 0.99731
     O2S21_VOLT: 3.23767
   response: 7E80641287FA8679B
+- expected_values:
+    LAMBDA21_VOLT: 0.99744
+    O2S21_VOLT: 3.24744
+  response: 7E80641287FAC67EB
